@@ -1,0 +1,24 @@
+# --- LangChain (latest) ---
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+
+# --- Vector store / models ---
+chromadb
+openai
+pypdf
+youtube-transcript-api
+
+# --- Config / API / UI ---
+python-dotenv
+fastapi
+uvicorn[standard]
+opentelemetry-api
+opentelemetry-sdk
+gradio
+
+# --- Testing ---
+pytest
